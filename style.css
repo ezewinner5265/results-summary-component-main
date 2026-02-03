@@ -1,0 +1,238 @@
+body {
+  background: hsl(221, 100%, 96%);
+}
+
+.card {
+  background: hsl(0, 0%, 100%);
+  border-radius: 20px;
+  margin: auto;
+  margin-top: 150px;
+  width: 86%;
+}
+
+.s-card {
+  color: white;
+  background: hsl(241, 81%, 54%);
+  border-radius: 20px;
+  padding: 10px 30px 20px 30px;
+  text-align: center;
+}
+
+h4 {
+  color: rgb(206, 206, 206);
+  font-family: "HankenGrosten-VariableFont", sans-serif;
+  font-size: 0.9rem;
+}
+
+.score {
+  background: linear-gradient(
+    to top,
+    hsla(241, 72%, 46%, 0),
+    hsla(256, 72%, 46%, 1)
+  );
+  border-radius: 50%;
+  margin: auto;
+  padding: 20px 0px 10px 0px;
+  width: 130px;
+}
+
+span {
+  display: block;
+  font-family: "HankenGrosten-Bold", sans-serif;
+  font-size: 3rem;
+}
+
+#spn {
+  color: rgba(185, 199, 212, 0.781);
+  font-family: "HankenGrosten-VariableFont", sans-serif;
+  font-size: 0.8rem;
+}
+
+h3 {
+  font-family: "HankenGrosten-VariableFont", sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: 0.1rem;
+  margin-bottom: 10px;
+}
+
+p {
+  color: rgb(206, 206, 206);
+  font-family: "HankenGrosten-VariableFont", sans-serif;
+  font-size: 0.8rem;
+}
+
+.t-card {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 0px 30px 20px 30px;
+}
+
+.sum {
+  color: black;
+}
+
+.reaction {
+  background: hsla(0, 100%, 67%, 0.068);
+  border-radius: 10px;
+  display: flex;
+  gap: 8px;
+  padding: 13px 10px 13px 10px;
+}
+
+.memory {
+  background: hsla(0, 100%, 67%, 0.048);
+  border-radius: 10px;
+  display: flex;
+  gap: 8px;
+  padding: 13px 10px 13px 10px;
+}
+
+.verbal {
+  background: hsla(166, 100%, 37%, 0.068);
+  border-radius: 10px;
+  display: flex;
+  gap: 8px;
+  padding: 13px 10px 13px 10px;
+}
+
+.visual {
+  background: hsla(234, 85%, 45%, 0.075);
+  border-radius: 10px;
+  display: flex;
+  gap: 8px;
+  padding: 13px 10px 13px 10px;
+}
+
+img {
+  width: 20px;
+}
+
+#detail {
+  display: flex;
+  justify-content: space-between;
+  flex: 1;
+}
+
+#h1 {
+  color: hsla(0, 100%, 67%, 0.863);
+  font-family: "HankenGrosten-Bold", sans-serif;
+  font-size: 0.9rem;
+}
+
+#h2 {
+  color: hsla(39, 100%, 56%, 0.726);
+  font-family: "HankenGrosten-Bold", sans-serif;
+  font-size: 0.9rem;
+}
+
+#h3 {
+  color: hsl(166, 100%, 37%);
+  font-family: "HankenGrosten-Bold", sans-serif;
+  font-size: 0.9rem;
+}
+
+#h4 {
+  color: hsl(234, 85%, 45%);
+  font-family: "HankenGrosten-Bold", sans-serif;
+  font-size: 0.9rem;
+}
+
+#num {
+  color: rgb(206, 206, 206);
+  font-family: "HankenGrosten-Medium", sans-serif;
+  font-size: 0.8rem;
+}
+
+b {
+  color: black;
+}
+
+#no {
+  color: hsl(224, 30%, 27%);
+  font-family: "HankenGrosten-Medium", sans-serif;
+  font-size: 0.8rem;  
+}
+
+button {
+  background: hsl(224, 30%, 27%);
+  border: none;
+  border-radius: 25px;  
+  color: white;
+  font-family: "HankenGrosten-Medium", sans-serif;
+  font-size: 1rem;
+  padding: 15px 0px 15px 0px;
+  width: 100%;
+}
+
+button:hover {
+  background: hsl(241, 81%, 54%);;
+  cursor: pointer;
+}
+
+@media (min-width: 23.43em) {
+  .card {
+    width: 83%;
+  }
+}
+
+@media (min-width: 26.56em) {
+  .card {
+    width: 72%;
+  }
+}
+
+@media (min-width: 48em) {
+  .card {
+    display: flex;
+  }
+
+  .s-card {
+    width: 50%;
+  }
+
+  h4 {
+    font-size: 1.2rem;
+  }
+
+  .t-card {
+    width: 50%;
+  }
+
+  .score {
+    padding: 35px 10px 25px 10px;
+    width: 130px;
+  }
+
+  img {
+    width: 20px;
+  }
+}
+
+@media (min-width: 64em) {
+  .card {
+    width: 58%;
+  }
+}
+
+@media (min-width: 90em) {
+  .card {
+    width: 41%;
+  }
+}
+
+@font-face {
+  font-family: "HankenGrosten-VariableFont";
+  src: url("./assets/fonts/HankenGrotesk-VariableFont_wght.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-family: "HankenGrosten-Bold";
+  src: url("./assets/fonts/static/HankenGrotesk-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "HankenGrosten-Medium";
+  src: url("./assets/fonts/static/HankenGrotesk-Medium.ttf") format("truetype");
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <link rel="stylesheet" href="style.css">
+
+  <title>Frontend Mentor | Results summary component</title>
+
+  <style>
+    .attribution { font-size: 11px; text-align: center; margin-top: 50px; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="s-card">
+      <h4>Your Result</h4>
+
+      <div class="score">
+        <span>76</span>
+        <span id="spn">of 100</span>
+      </div>
+
+      <h3>Great</h3>
+      <p>You scored higher than 65% of the people who have taken these tests.</p>
+    </div>
+
+    <div class="t-card">
+       <h4 class="sum">Summary</h4>
+
+      <div class="reaction">
+        <img src="./assets/images/icon-reaction.svg" alt="">
+        <div id="detail">
+        <span id="h1">Reaction</span>
+        <span id="num"><b>80</b> / 100</span>
+        </div>
+      </div>
+
+      <div class="memory">
+        <img src="./assets/images/icon-memory.svg" alt="">
+        <div id="detail">
+          <span id="h2">Memory</span>
+          <span id="num"><b>92</b> / 100</span>
+        </div>
+      </div>
+
+      <div class="verbal">
+        <img src="./assets/images/icon-verbal.svg" alt="">
+        <div id="detail">
+          <span id="h3">Verbal</span>
+          <span id="num"><b>61</b> / 100</span>
+        </div>         
+      </div>
+
+      <div class="visual">
+        <img src="./assets/images/icon-visual.svg" alt="">
+        <div id="detail">
+          <span id="h4">Visual</span>
+          <span id="num"><b>73</b> / 100</span>
+        </div>
+      </div>
+
+      <div>
+          <button type="button">Continue</button>
+      </div>
+    </div>
+  </div>
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">Frontend Mentor</a>.
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
